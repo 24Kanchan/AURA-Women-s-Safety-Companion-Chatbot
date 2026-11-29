@@ -1,0 +1,8 @@
+{
+  "name": "AURA - Feel Safe Every Step",
+  "description": "A customized AI safety companion with voice interaction, SOS features, and a glassmorphism UI.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
